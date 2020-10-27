@@ -18,7 +18,7 @@
 
 * [Estados del juego](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Estados-del-juego)
 
-* [Interfaces](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Interfaces)
+* [Interfaces](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Interfaces)
 
 * [Personajes](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Personajes)
   * [Gustavo](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Aeris) 
