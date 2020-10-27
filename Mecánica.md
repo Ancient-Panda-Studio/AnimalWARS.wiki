@@ -15,7 +15,7 @@ Para poder completar los niveles, inicialmente los jugadores escogerán 1 [**Per
   * [Hodori](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Hodori)
 
 
-** _Cada personaje cuenta con una habilidad única, que le permitirá obtener una pequeña ventaja en ciertos momentos, con el fin de superar al equipo enemigo o para realizar estrategias con su propio equipo_
+** _Cada personaje cuenta con una [**Habilidad**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) única, que le permitirá obtener una pequeña ventaja en ciertos momentos, con el fin de superar al equipo enemigo o para realizar estrategias con su propio equipo_
 
 
 ***
