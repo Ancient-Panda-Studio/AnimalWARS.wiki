@@ -1,6 +1,6 @@
 # Índice
 
-* [Sinopsis de Jugabilidad y Contenido](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Sinopsis-de-Jugabilidad-y-Contenido)
+* [Sinopsis de Jugabilidad y Contenido](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Sinopsis-de-Jugabilidad-y-Contenido)
 
 * [Categoría](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Categor%C3%ADa)
 
