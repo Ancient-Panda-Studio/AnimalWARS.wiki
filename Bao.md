@@ -1,4 +1,4 @@
-| Bao| ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Personajes/ConceptsArts/concept_art_bao.png) |
+| Bao| ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Characters/ConceptsArts/concept_art_bao.png) |
 | ----: | ---: |
 
 * **Descripción**: Bao es un Oso Panda, procedente del Bosque de Bambú de la China Ancestral, anteriormente se dedicaba a ser leñador para el Emperador, su especialidad es la fuerza de sus músculos y su envestida, su gran fuerza y firmeza le permiten alejar a sus contrincantes y avanzar hacia su objetivo, es muy amable y fuerte, le encanta el bambú, el sol y las mariposas.
