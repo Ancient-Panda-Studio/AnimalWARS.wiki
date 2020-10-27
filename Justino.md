@@ -1,4 +1,4 @@
-| Aeris | ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Personajes/ConceptsArts/concept_art_justino.png) |
+| Justino | ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Personajes/ConceptsArts/concept_art_justino.png) |
 | ----: | ---: |
 
 
