@@ -28,7 +28,7 @@
   * [Rafiki](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Rafiki)
   * [Hodori](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Hodori)
 
-* [Habilidades](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Armas)
+* [Habilidades](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades)
 
 * [Armas](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Armas)
 
