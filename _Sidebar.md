@@ -16,7 +16,7 @@
  
 * [Controles](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Controles)
 
-* [Estados del juego](https://github.com/Ancient-Panda-Studio/Steam_heart/blob/master/WikiResources/Flowchart/flowchart.png)
+* [Estados del juego](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Flowchart/flowchart.png)
 
 * [Interfaces](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Interfaces)
 
