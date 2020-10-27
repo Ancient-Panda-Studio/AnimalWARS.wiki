@@ -15,7 +15,7 @@ Es un lobo fuerte y veloz que gracias a su habilidad exclusiva de [**Aullido Fer
  
 Tendrá una habilidad exclusiva que le permitirá avanzar con distintas mecánicas y jugabilidades en las diferentes pruebas respecto al resto de personajes.
  
-Su habilidad exclusiva es un **Aullido Feroz** que ha sido perfeccionando gracias a su entrenamiento y le será útil y ventajoso en algunas de las pruebas.
+Su habilidad exclusiva es un [**Aullido Feroz**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) que ha sido perfeccionando gracias a su entrenamiento y le será útil y ventajoso en algunas de las pruebas.
  
 * **Armas**: Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
  
