@@ -17,9 +17,9 @@ Tendrá una habilidad exclusiva que le permitirá avanzar con distintas mecánic
  
 Su habilidad exclusiva es una [**Envestida Firme**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) que ha sido perfeccionando durante generaciones por sus familiares y le será útil y ventajoso en algunas de las pruebas.
 
-* **Armas**: Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
+* [**Armas**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Armas): Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
 
-* **Ítems**: El personaje cuenta con diferentes consumibles que encontrará por los mapas, los cuales pueden aumentar los efectos de sus habilidades.
+* [**Ítems**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Ítems): El personaje cuenta con diferentes consumibles que encontrará por los mapas, los cuales pueden aumentar los efectos de sus habilidades.
  
 * **Personaje No-Jugable**: El personaje es manejado por el jugador al ser este uno de los personajes a elegir.
 
