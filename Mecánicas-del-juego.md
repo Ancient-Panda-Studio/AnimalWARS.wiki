@@ -10,7 +10,7 @@
 
 ### Personajes disponibles: 
 
-Para poder completar los niveles, inicialmente los jugadores escogerán 1 personaje de los 6 disponibles en el juego los cuales son:
+Para poder completar los niveles, inicialmente los jugadores escogerán 1 personaje de los 6 [**Personajes**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Personajes) en el juego los cuales son:
   * [Gustavo](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Gustavo) 
   * [Fenrir](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Fenrir)
   * [Bao](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Bao)
