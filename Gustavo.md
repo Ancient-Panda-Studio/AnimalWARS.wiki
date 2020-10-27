@@ -20,7 +20,7 @@ Su habilidad exclusiva es un [**Doble Salto**](https://github.com/Ancient-Panda-
 
 * [**Armas**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Armas): Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
  
-* **Ítems**: El personaje cuenta con diferentes consumibles que encontrará por los mapas, los cuales pueden aumentar los efectos de sus habilidades.
+* [**Items**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Ítems): El personaje cuenta con diferentes consumibles que encontrará por los mapas, los cuales pueden aumentar los efectos de sus habilidades.
  
 * **Personaje No-Jugable**: El personaje es manejado por el jugador al ser este uno de los personajes a elegir.
 
