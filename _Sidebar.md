@@ -22,7 +22,7 @@
 
 * [Personajes](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Personajes)
   * [Gustavo](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Gustavo) 
-  * [Fenrir](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Aurum)
+  * [Fenrir](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Fenrir)
   * [Bao](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Stagni)
   * [Justino](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Ciudadanos-NPC's)
   * [Rafiki](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Ciudadanos-NPC's)
