@@ -14,7 +14,7 @@
 
 * [Cámara](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/C%C3%A1mara)
  
-* [Controles](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Controles)
+* [Controles](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Controles)
 
 * [Estados del juego](https://github.com/Ancient-Panda-Studio/Steam_heart/blob/master/WikiResources/Flowchart/flowchart.png)
 
