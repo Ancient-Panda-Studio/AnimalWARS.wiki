@@ -7,12 +7,12 @@ Cada escenario/nivel disponible en nuestro título, ofrecerá un objetivo difere
 
 
 Para poder completar los niveles, inicialmente los jugadores escogerán 1 personaje de los 6 disponibles en el juego los cuales son:
-* **Panda**
-* **Rana**
-* **Lobo**
-* **Castor**
-* **Mono**
-* **Tigre**
+  * [Gustavo](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Gustavo) 
+  * [Fenrir](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Fenrir)
+  * [Bao](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Bao)
+  * [Justino](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Justino)
+  * [Rafiki](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Rafiki)
+  * [Hodori](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Hodori)
 
 
 ** _Cada personaje cuenta con una habilidad única, que le permitirá obtener una pequeña ventaja en ciertos momentos, con el fin de superar al equipo enemigo o para realizar estrategias con su propio equipo_
