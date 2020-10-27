@@ -34,7 +34,7 @@
 
 * [Items](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/%C3%8Dtems)
 
-* [Concepts arts](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Concepts-Arts)
+* [Concepts arts](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Concepts-Arts)
 
 * [Mockups](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Mockups)
 
