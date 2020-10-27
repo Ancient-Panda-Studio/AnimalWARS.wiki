@@ -17,7 +17,8 @@ Tendrá una habilidad exclusiva que le permitirá avanzar con distintas mecánic
  
 Su habilidad exclusiva es un [**Doble Salto**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) que ha ido perfeccionando durante sus años como trapecista y le será útil y ventajoso en algunas de las pruebas.
  
-* **Armas**: Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
+
+* [**Armas**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Armas): Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
  
 * **Ítems**: El personaje cuenta con diferentes consumibles que encontrará por los mapas, los cuales pueden aumentar los efectos de sus habilidades.
  
