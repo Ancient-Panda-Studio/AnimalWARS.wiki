@@ -1,4 +1,4 @@
-| Hodori| ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Personajes/ConceptsArts/concept_art_hodori.png) |
+| Hodori| ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Characters/ConceptsArts/concept_art_hodori.png) |
 | ----: | ---: |
 
 * **Descripción**: Hodori es un Tigre, procedente de la Selva de la India, anteriormente se dedicaba a ser Guardabosques y a proteger a los animales de la selva, su especialidad es la fuerza de sus músculos y su inteligencia, su gran fuerza y astucia le permiten detectara los objetivos y avanzar hacia sus pruebas, es muy noble y fuerte, le encanta el agua, los árboles y la carpintería.
