@@ -15,7 +15,7 @@ Es un Panda poderoso y firme que gracias a su habilidad exclusiva de [**Envestid
  
 Tendrá una habilidad exclusiva que le permitirá avanzar con distintas mecánicas y jugabilidades en las diferentes pruebas respecto al resto de personajes.
  
-Su habilidad exclusiva es una **Envestida Firme** que ha sido perfeccionando durante generaciones por sus familiares y le será útil y ventajoso en algunas de las pruebas.
+Su habilidad exclusiva es una [**Envestida Firme**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) que ha sido perfeccionando durante generaciones por sus familiares y le será útil y ventajoso en algunas de las pruebas.
 
 * **Armas**: Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
 
