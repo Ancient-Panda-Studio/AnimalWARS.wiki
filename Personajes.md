@@ -3,11 +3,11 @@ Desde esta sección podrás acceder a la información de los personajes de **Ani
 
 | Personajes |
 | ---------: |
-  * [Gustavo](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Aeris) 
-  * [Fenrir](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Aurum)
-  * [Bao](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Stagni)
-  * [Justino](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Ciudadanos-NPC's)
-  * [Rafiki](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Ciudadanos-NPC's)
-  * [Hodori](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Ciudadanos-NPC's)
+  * [Gustavo](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Gustavo) 
+  * [Fenrir](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Fenrir)
+  * [Bao](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Bao)
+  * [Justino](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Justino)
+  * [Rafiki](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Rafiki)
+  * [Hodori](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Hodori)
 
 ---
