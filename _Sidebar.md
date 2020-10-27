@@ -4,7 +4,7 @@
 
 * [Categoría](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Categor%C3%ADa)
 
-* [Mecánica](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Mec%C3%A1nica)
+* [Mecánica](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Mec%C3%A1nica)
 
 * [Público](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/P%C3%BAblico)
 
