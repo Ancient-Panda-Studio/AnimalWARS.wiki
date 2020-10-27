@@ -8,13 +8,13 @@
  
 Es uno de los 6 personajes disponibles que podrá elegir el jugador al inicio de la partida.
  
-Es un Tigre ágil y fuerte que gracias a su habilidad exclusiva de **Horizonte Rastreador** podrá localizar fácilmente los objetivos a los que se enfrente, así como a sus enemigos, lo que le ayudará a completar sus objetivos.
+Es un Tigre ágil y fuerte que gracias a su habilidad exclusiva de [**Horizonte Rastreador**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) podrá localizar fácilmente los objetivos a los que se enfrente, así como a sus enemigos, lo que le ayudará a completar sus objetivos.
  
 * **Encuentro**: El personaje es jugable desde el inicio del juego, podrá ser elegido de entre 6 animales distintos por el jugador.
  
 Tendrá una habilidad exclusiva que le permitirá avanzar con distintas mecánicas y jugabilidades en las diferentes pruebas respecto al resto de personajes.
  
-Su habilidad exclusiva es un poder de Horizonte Rastreador que ha sido perfeccionando durante generaciones y le permite detectar cosas que el resto no puede y le será útil y ventajoso en algunas de las pruebas.
+Su habilidad exclusiva es un poder de [**Horizonte Rastreador**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) que ha sido perfeccionando durante generaciones y le permite detectar cosas que el resto no puede y le será útil y ventajoso en algunas de las pruebas.
  
 * **Armas**: Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
  
