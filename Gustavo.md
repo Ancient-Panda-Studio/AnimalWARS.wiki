@@ -1,4 +1,4 @@
-| Gustavo| ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Personajes/ConceptsArts/concept_art_gustavo.png) |
+| Gustavo| ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Characters/ConceptsArts/concept_art_gustavo.png) |
 | ----: | ---: |
 
 
