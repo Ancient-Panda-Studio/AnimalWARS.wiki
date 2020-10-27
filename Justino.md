@@ -15,7 +15,7 @@ Es un Castor hábil e inteligente que gracias a su habilidad exclusiva de Constr
  
 Tendrá una habilidad exclusiva que le permitirá avanzar con distintas mecánicas y jugabilidades en las diferentes pruebas respecto al resto de personajes.
  
-Su habilidad exclusiva es una **Construcción Veloz** que ha sido heredada de sus padres y perfeccionada en la presa lo que le será útil y ventajoso en algunas de las pruebas.
+Su habilidad exclusiva es una [**Construcción Veloz**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) que ha sido heredada de sus padres y perfeccionada en la presa lo que le será útil y ventajoso en algunas de las pruebas.
  
 * **Armas**: Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
  
