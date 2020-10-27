@@ -19,7 +19,7 @@ Su habilidad exclusiva es un [**Aullido Feroz**](https://github.com/Ancient-Pand
  
 * [**Armas**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Armas): Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
  
-* **Items**: El personaje cuenta con diferentes consumibles que encontrará por los mapas, los cuales pueden aumentar los efectos de sus habilidades.
+* [**Ítems**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Ítems): El personaje cuenta con diferentes consumibles que encontrará por los mapas, los cuales pueden aumentar los efectos de sus habilidades.
  
 * **Personaje No-Jugable**: El personaje es manejado por el jugador al ser este uno de los personajes a elegir.
 
