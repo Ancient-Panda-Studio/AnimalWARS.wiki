@@ -15,7 +15,7 @@ Nuestro título al tratarse de un juego Party Games, introduce al jugador en una
 Para iniciar una partida, uno de los miembros tendrá que crear una party e invitar al resto de jugadores a su partida privada. 
 
 
-Antes de empezar el juego cada jugador escogerá a 1 de los 6 personajes disponibles, los cuales poseen habilidades únicas que permitirán cambiar el curso de las pruebas, con el fin de potenciar más las estrategias en equipo.
+Antes de empezar el juego cada jugador escogerá a 1 de los 6 [**Personajes**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Personajes) disponibles, los cuales poseen habilidades únicas que permitirán cambiar el curso de las pruebas, con el fin de potenciar más las estrategias en equipo.
 
 
 Una vez finalizada una partida se le otorgará a cada jugador unas monedas virtuales dependiendo del resultado y desarrollo de la partida, las cuales permitirán desbloquear cosméticos o gestos, para la personalización de los 6 personajes disponibles.
