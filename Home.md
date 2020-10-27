@@ -1,7 +1,8 @@
 
 ***
 
-![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Banner/banne_animal_war.png)
+
+![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Mockups/mockup_animal_war.png)
 
 ---
 
