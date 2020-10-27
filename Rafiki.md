@@ -9,13 +9,13 @@
  
 Es uno de los 6 personajes disponibles que podrá elegir el jugador al inicio de la partida.
  
-Es un Mono ingenioso y ocurrente que gracias a su habilidad exclusiva de Humo Cegador podrá dificultar la visión a sus enemigos creando una niebla que le permitirá alejar a sus enemigos durante un tiempo y avanzar en el desafío, lo que le ayudará a completar sus objetivos.
+Es un Mono ingenioso y ocurrente que gracias a su habilidad exclusiva de [**Humo Cegador**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) podrá dificultar la visión a sus enemigos creando una niebla que le permitirá alejar a sus enemigos durante un tiempo y avanzar en el desafío, lo que le ayudará a completar sus objetivos.
  
 * **Encuentro**: El personaje es jugable desde el inicio del juego, podrá ser elegido de entre 6 animales distintos por el jugador.
  
 Tendrá una habilidad exclusiva que le permitirá avanzar con distintas mecánicas y jugabilidades en las diferentes pruebas respecto al resto de personajes.
  
-Su habilidad exclusiva es un **Humo Cegador** que crea a partir de los conocimientos de magia de raíces y arena que ha aprendido a lo largo de los años y le será útil y ventajoso en algunas de las pruebas.
+Su habilidad exclusiva es un [**Humo Cegador**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) que crea a partir de los conocimientos de magia de raíces y arena que ha aprendido a lo largo de los años y le será útil y ventajoso en algunas de las pruebas.
  
 * **Armas**: Los personajes no tienen armas iniciales, pero pueden encontrar distintos objetos en los mapas que cumplirán esta función adicional.
  
