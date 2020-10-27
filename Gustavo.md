@@ -9,7 +9,7 @@
 
  Gustavo es uno de los 6 personajes disponibles que podrá elegir el jugador al inicio de la partida.
  
- Gustavo es una rana hábil y veloz que gracias a su habilidad exclusiva de Doble Salto podrá acceder a lugares más elevados lo cual le ayudará a completar sus objetivos.
+ Gustavo es una rana hábil y veloz que gracias a su habilidad exclusiva de [**Doble Salto**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) podrá acceder a lugares más elevados lo cual le ayudará a completar sus objetivos.
  
 * **Encuentro**: El personaje es jugable desde el inicio del juego, podrá ser elegido de entre 6 animales distintos por el jugador.
  
