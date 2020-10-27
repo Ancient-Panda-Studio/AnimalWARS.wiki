@@ -33,7 +33,7 @@ Para poder activar las habilidad  especial de cada personaje será mediante la t
 
 ### Jugabilidad: 
 
-Dentro de cada partida los jugadores podrán encontrar, armas o objetos que les ayudarán a completar el objetivo del minijuego en el que se encuentren, para coger los objetos el jugador utilizará la tecla F de la misma manera que lo soltará y para utilizarlo será mediante el M2.
+Dentro de cada partida los jugadores podrán encontrar, [**Armas**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Armas) o [**Ítems**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Ítems) que les ayudarán a completar el objetivo del minijuego en el que se encuentren, para coger los objetos el jugador utilizará la tecla F de la misma manera que lo soltará y para utilizarlo será mediante el M2.
 
 En caso de ser lanzado fuera de los perímetros aceptados por cada nivel, el jugador aparecerá de nuevo en el punto de partida de ese nivel.
 
