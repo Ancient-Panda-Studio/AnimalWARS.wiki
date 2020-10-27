@@ -26,7 +26,7 @@
   * [Bao](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Bao)
   * [Justino](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Justino)
   * [Rafiki](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Rafiki)
-  * [Hodori](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Ciudadanos-NPC's)
+  * [Hodori](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Hodori)
 
 * [Habilidades](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Armas)
 
