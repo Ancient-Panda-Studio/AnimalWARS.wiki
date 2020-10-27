@@ -9,7 +9,7 @@
  
 Es uno de los 6 personajes disponibles que podrá elegir el jugador al inicio de la partida.
  
-Es un Castor hábil e inteligente que gracias a su habilidad exclusiva de Construcción Veloz podrá fabricar estructuras simples que le permitirán alcanzar nuevos lugares sin importar sus limitaciones físicas, lo que le ayudará a completar sus objetivos.
+Es un Castor hábil e inteligente que gracias a su habilidad exclusiva de [**Construcción Veloz**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) podrá fabricar estructuras simples que le permitirán alcanzar nuevos lugares sin importar sus limitaciones físicas, lo que le ayudará a completar sus objetivos.
  
 * **Encuentro**: El personaje es jugable desde el inicio del juego, podrá ser elegido de entre 6 animales distintos por el jugador.
  
