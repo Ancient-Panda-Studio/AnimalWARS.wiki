@@ -2,7 +2,7 @@
 
 * [Sinopsis de Jugabilidad y Contenido](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Sinopsis-de-Jugabilidad-y-Contenido)
 
-* [Categoría](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Categor%C3%ADa)
+* [Categoría](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Categor%C3%ADa)
 
 * [Mecánica](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Mec%C3%A1nica)
 
