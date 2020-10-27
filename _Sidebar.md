@@ -32,7 +32,7 @@
 
 * [Armas](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Armas)
 
-* [Items](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/%C3%8Dtems)
+* [Items](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/%C3%8Dtems)
 
 * [Concepts arts](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Concepts-Arts)
 
