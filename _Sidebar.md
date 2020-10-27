@@ -10,7 +10,7 @@
 
 * [Visión general del juego](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Visi%C3%B3n-general-del-juego)
 
-* [Mecánicas del juego](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Mec%C3%A1nicas-del-juego)
+* [Mecánicas del juego](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Mec%C3%A1nicas-del-juego)
 
 * [Cámara](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/C%C3%A1mara)
  
