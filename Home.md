@@ -1,7 +1,7 @@
 
 ***
 
-![](https://github.com/Ancient-Panda-Studio/Steam_heart/blob/master/WikiResources/Mockups/mockup_ciudad_neos.png)
+![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Banner/banne_animal_war.png)
 
 ---
 
