@@ -25,7 +25,7 @@ Para poder completar los niveles, inicialmente los jugadores escogerán 1 person
 
 ### Controles personajes: 
 
-Para poder activar las habilidad  especial de cada personaje será mediante la tecla E. Cada habilidad tiene un determinado tiempo de reutilización, con el fin de evitar que un personaje pueda desbalancear el juego por completo, de esta manera queremos provocar en los jugadores una mayor atención para determinar los momentos adecuados para utilizar dichas habilidades.
+Para poder activar las [**Habilidades**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) especiales de cada personaje será mediante la tecla E. Cada habilidad tiene un determinado tiempo de reutilización, con el fin de evitar que un personaje pueda desbalancear el juego por completo, de esta manera queremos provocar en los jugadores una mayor atención para determinar los momentos adecuados para utilizar dichas habilidades.
 
 
 ***
