@@ -8,7 +8,7 @@
   
 Es uno de los 6 personajes disponibles que podrá elegir el jugador al inicio de la partida.
  
-Es un Panda poderoso y firme que gracias a su habilidad exclusiva de **Envestida Firme** podrá lanzar y dispersar a sus enemigos, alejándolos de su camino durante un tiempo y avanzar en el desafío, lo que le ayudará a completar sus objetivos.
+Es un Panda poderoso y firme que gracias a su habilidad exclusiva de [**Envestida Firme**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) podrá lanzar y dispersar a sus enemigos, alejándolos de su camino durante un tiempo y avanzar en el desafío, lo que le ayudará a completar sus objetivos.
 
  
 * **Encuentro**: El personaje es jugable desde el inicio del juego, podrá ser elegido de entre 6 animales distintos por el jugador.
