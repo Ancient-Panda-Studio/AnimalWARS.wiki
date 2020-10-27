@@ -38,4 +38,4 @@
 
 * [Mockups](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Mockups)
 
-* [Miembros del equipo](https://github.com/Ancient-Panda-Studio/Steam_heart/wiki/Miembros-del-equipo)
+* [Miembros del equipo](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Miembros-del-equipo)
