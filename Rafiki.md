@@ -1,4 +1,4 @@
-| Rafiki| ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Personajes/ConceptsArts/concept_art_rafiki.png) |
+| Rafiki| ![](https://github.com/Ancient-Panda-Studio/AnimalWARS/blob/Stable/WikiResources/Characters/ConceptsArts/concept_art_rafiki.png) |
 | ----: | ---: |
 
 * **Descripción**: Rafiki es un Babuino Mandril, procedente de la Sabana Africana, anteriormente se dedicaba a ser el Chamán de su manada y el guía de los Safaris, su especialidad es la astucia y su ingenio, sus grandes habilidades le permiten dificultar la visión a sus enemigos y avanzar hacia su objetivo, es muy protector y fuerte, le encantan los plátanos, la arena y las danzas africanas.
