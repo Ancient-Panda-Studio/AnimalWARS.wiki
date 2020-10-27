@@ -9,7 +9,7 @@
  
 Es uno de los 6 personajes disponibles que podrá elegir el jugador al inicio de la partida.
  
-Es un lobo fuerte y veloz que gracias a su habilidad exclusiva de **Aullido Feroz** podrá paralizar a sus enemigos durante unos segundos y avanzar en el desafío, lo que le ayudará a completar sus objetivos.
+Es un lobo fuerte y veloz que gracias a su habilidad exclusiva de [**Aullido Feroz**](https://github.com/Ancient-Panda-Studio/AnimalWARS/wiki/Habilidades) podrá paralizar a sus enemigos durante unos segundos y avanzar en el desafío, lo que le ayudará a completar sus objetivos.
  
 * **Encuentro**: El personaje es jugable desde el inicio del juego, podrá ser elegido de entre 6 animales distintos por el jugador.
  
